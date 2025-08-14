@@ -22,12 +22,12 @@ javac program/**/*.java
 ```
 
 ### 2) Run
-```bash
+```
 java program.Main <path_to_test_file>
 ```
 
 Example:
-```bash
+```
 java program.Main testes/teste1.txt
 ```
 
