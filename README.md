@@ -1,2 +1,1 @@
-# Labirinto-em-Java
-
+# Labrirint Scape Algorithm
